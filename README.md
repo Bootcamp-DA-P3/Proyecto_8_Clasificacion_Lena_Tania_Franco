@@ -14,6 +14,17 @@ Para ejecutarla en local:
 streamlit run app/app.py
 ```
 
+### 🐳 Ejecutar con Docker
+
+No requiere instalar Python ni dependencias, solo [Docker Desktop](https://www.docker.com/products/docker-desktop/) abierto.
+
+```bash
+docker build -t findex-app .
+docker run --rm -p 8501:8501 findex-app
+```
+
+Luego abrir **http://localhost:8501**. Para detenerlo: `Ctrl + C`.
+
 ## Estructura
 
 ```
