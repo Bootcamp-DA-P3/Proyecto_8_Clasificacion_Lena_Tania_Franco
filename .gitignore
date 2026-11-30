@@ -226,8 +226,6 @@ __marimo__/
 data/processed/*
 !data/processed/.gitkeep
 
-# Artefactos generados (modelos y preprocesador), no se versionan
-models/*.joblib
 
 # Configuración local de Claude Code
 .claude/
