@@ -198,7 +198,9 @@ st.divider()
 # ── Formulario ───────────────────────────────────────────────────────────────
 st.subheader("📋 Perfil de la persona")
 
-with st.form("formulario_prediccion"):
+# Sin st.form: dentro de un formulario Streamlit no se vuelve a ejecutar hasta
+# pulsar el botón, y la lista de países no se actualizaba al cambiar la región.
+with st.container():
     col1, col2 = st.columns(2)
 
     with col1:
@@ -273,7 +275,7 @@ with st.form("formulario_prediccion"):
     else:
         pais_code = st.text_input("Código de economía (ISO-3)", value="USA")
 
-    submitted = st.form_submit_button("🔮 Predecir", use_container_width=True)
+    submitted = st.button("🔮 Predecir", use_container_width=True)
 
 # ── Resultado ─────────────────────────────────────────────────────────────────
 if submitted:
